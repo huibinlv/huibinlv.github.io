@@ -49,7 +49,7 @@ round-avatar: true
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
   email: "huibinlv@illinois.edu"
-  google scholar: "https://scholar.google.com/citations?user=2h2wIRUAAAAJ&hl=en"
+  google-scholar: "2h2wIRUAAAAJ"
 
 # If you want your website to generate an RSS feed, provide a description
 # The URL for the feed will be https://<your_website>/feed.xml
