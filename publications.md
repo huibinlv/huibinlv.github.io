@@ -13,13 +13,13 @@ Teo QW\*, Mou Z\*, Liu W\*, **Lv H**\*, Mao KJ, Huang JJ, Huan YW, Lei R, Gopal 
 
 Stroh GL, **Lv H**, Chen C, Sun Y, Pholcharee T, Zhu C, Teo ST, Mitchell DA, Mok CKP#, Wu NC#. [Antibodies targeting a conserved cryptic epitope at the influenza hemagglutinin head-stem interface via distinct binding modes](https://pubmed.ncbi.nlm.nih.gov/42856120/). *bioRxiv* (2026)
 
-Tun HM, Zhao S, Chen C, Chen Y, Peng Y, **Lv H**, Zhu J, Tang YS, Chan KKP, Ip BY, Sun Y, Liu X, Yiu K, Hui DSC, Mok CKP. [Differential prolonged multiomic responses to mRNA and inactivated virus COVID-19 vaccines](https://assets-eu.researchsquare.com/files/rs-10011166/v1/3e2ae608-0f75-471b-8986-9f62eb718044.pdf). *Research Square* (2026)
-
 Teo QW#, **Lv H**, Pholcharee T, Chen X, Ramadin V, Mao KJ, Huang JJ, Rivera-Cardona J, Zhu J, Huan YW, Shao EK, Tun HM, Brooke CB, Radoshevich L, Sanyal S#, Wu NC#. [TRIM21 is a molecular rheostat for influenza A virus replication](https://pubmed.ncbi.nlm.nih.gov/41889827/). *bioRxiv* (2026)
 
 **Lv H**\*, Harrington WN\*, Liu W\*, Naser D\*, Huan YW\*, Thames E\*, Chopra P, Pholcharee T, Seiler P, Ayala E, Monterroso A, Ji W, Teo QW, Gopal AB, Ma EX, Wu DC, Ardagh MR, Mehta A, Huang JJ, Tong M, Honzay G, Shirkey B, Guthmiller JJ, Boons GJ, Stadtmueller BM#, Webby RJ#, Wu NC#. [Structural insights into antibody responses against influenza A virus in its natural reservoir](https://pubmed.ncbi.nlm.nih.gov/41959152/). *bioRxiv* (2026)
 
 ## 2026
+
+Tun HM, Zhao S, Chen C, Chen Y, Peng Y, **Lv H**, Zhu J, Tang YS, Chan KKP, Ip BY, Sun Y, Liu X, Yiu K, Hui DSC, Mok CKP. [Differential prolonged multiomic responses to mRNA and inactivated virus COVID-19 vaccines](https://assets-eu.researchsquare.com/files/rs-10011166/v1/3e2ae608-0f75-471b-8986-9f62eb718044.pdf). *Cellular and Molecular Life Sciences* (2026)
 
 Feng Z\*, Teo QW\*, Ibrahim BA, Liu W, Zhang D, **Lv H**, Mao KJ, Tong M, Shao EK, Gregory DA, Wilson IA, Johnson MC#, Yuan M#, Wu NC#. [A highly divergent cryptic SARS-CoV-2 lineage exhibits strong receptor binding and altered antigenicity](https://www.nature.com/articles/s41467-026-79917-4). *Nature Communications* (2026)
 
