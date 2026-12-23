@@ -19,7 +19,7 @@ Teo QW#, **Lv H**, Pholcharee T, Chen X, Ramadin V, Mao KJ, Huang JJ, Rivera-Car
 
 ## 2026
 
-Tun HM, Zhao S, Chen C, Chen Y, Peng Y, **Lv H**, Zhu J, Tang YS, Chan KKP, Ip BY, Sun Y, Liu X, Yiu K, Hui DSC, Mok CKP. [Differential prolonged multiomic responses to mRNA and inactivated virus COVID-19 vaccines](https://assets-eu.researchsquare.com/files/rs-10011166/v1/3e2ae608-0f75-471b-8986-9f62eb718044.pdf). *Cellular and Molecular Life Sciences* (2026)
+Tun HM\*, Zhao S\*, Chen C\*, Chen Y, Peng Y, **Lv H**, Zhu J, Tang YS, Chan KKP, Ip BY, Sun Y, Liu X, Yiu K, Hui DSC#, Mok CKP#. [Differential prolonged multiomic responses to mRNA and inactivated virus COVID-19 vaccines](https://doi.org/10.1007/s00018-026-06455-z). *Cellular and Molecular Life Sciences* 83:477 (2026)
 
 Feng Z\*, Teo QW\*, Ibrahim BA, Liu W, Zhang D, **Lv H**, Mao KJ, Tong M, Shao EK, Gregory DA, Wilson IA, Johnson MC#, Yuan M#, Wu NC#. [A highly divergent cryptic SARS-CoV-2 lineage exhibits strong receptor binding and altered antigenicity](https://www.nature.com/articles/s41467-026-79917-4). *Nature Communications* (2026)
 
